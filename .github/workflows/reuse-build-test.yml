@@ -51,14 +51,9 @@ jobs:
     - name: Publish Coverage Summary
       if: ${{ !cancelled() }}
       run: Get-Content ./artifacts/CoverageReports/MarkdownSummaryGithub/SummaryGithub.md | Add-Content $Env:GITHUB_STEP_SUMMARY
+
     - name: Publish
       run: ./build/publish.ps1
-
-    - name: Upload Coverage Report
-      uses: actions/upload-artifact@v7
-      with:
-        name: coverage-reports
-        path: ./artifacts/CoverageReports/
 
     - name: Upload Published Artifact
       uses: actions/upload-artifact@v7
