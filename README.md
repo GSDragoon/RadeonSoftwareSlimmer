@@ -2,9 +2,7 @@
 
 **[https://github.com/GSDragoon/RadeonSoftwareSlimmer](https://github.com/GSDragoon/RadeonSoftwareSlimmer)**
 
-![Release](https://img.shields.io/github/actions/workflow/status/GSDragoon/RadeonSoftwareSlimmer/event-release.yml?branch=master&label=release)
 ![Continuous-Integration](https://img.shields.io/github/actions/workflow/status/GSDragoon/RadeonSoftwareSlimmer/event-ci.yml?branch=master&label=continuous%20integration)
-
 ![Latest-Release-Version](https://img.shields.io/github/v/release/GSDragoon/RadeonSoftwareSlimmer?display_name=tag&color=orange)
 ![Latest-Release-Date](https://img.shields.io/github/release-date/GSDragoon/RadeonSoftwareSlimmer
 )
